@@ -55,6 +55,7 @@ Tem algum conteúdo interessante em português? [Nos ajude](contributing.md) a t
 | Blog | 🇧🇷 | [O modelo C4 de documentação para Arquitetura de Software](https://www.infoq.com/br/articles/C4-architecture-model/)| Simon Brown
 | Livro | 🇺🇸 | [Release It!: Design and Deploy Production-Ready Software](https://www.amazon.com.br/Release-Design-Production-Ready-Software-English-ebook/dp/B079YWMY2V)| Michael T. Nygard
 | Livro | 🇺🇸 | [Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems](https://www.amazon.com.br/Designing-Data-Intensive-Applications-Reliable-Maintainable-ebook/dp/B06XPJML5D)| Martin Kleppmann
+| Repositório | 🇺🇸 | [Grokking System Design](https://github.com/design-gurus/grokking-system-design)| Arslan Ahmad
 
 
 ### Produto
